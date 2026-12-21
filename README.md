@@ -27,7 +27,9 @@ Proyecto de título Duoc UC · Desarrollo Full Stack en equipo.
 
 Plataforma de comercio electrónico para microemprendedores que integra tiendas independientes, autenticación, catálogos optimizados para SEO, pedidos por WhatsApp, pagos Khipu, suscripciones y analítica.
 
-**Mis aportes:** gestión de productos e imágenes, límites de planes, modelado de datos multitenant y pruebas con Vitest. Trabajo colaborativo con Scrum, pull requests y GitHub Actions.
+**Mis aportes:** gestión de productos, categorías e imágenes; planes y límites de suscripción; moderación administrativa; aceptación de términos durante el onboarding; mejoras de interfaz y recorridos guiados (Driver.js); modelado de datos y pruebas con Vitest.
+
+**13 pull requests integrados** desde mi cuenta en el repositorio colaborativo, con evidencias enlazadas en el caso de estudio. Trabajo en equipo mediante Scrum, GitHub Flow y CI/CD.
 
 **Stack del proyecto:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Auth.js · Docker · DigitalOcean · Cloudflare R2.
 
