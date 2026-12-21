@@ -5,7 +5,7 @@
 **Desarrollo de software · UX/UI · Diseño digital**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3867A3?style=for-the-badge)](https://www.linkedin.com/in/paulina-zuniga/)
-[![GitHub](https://img.shields.io/badge/GitHub-7552A0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pauzunigaa)
+[![Proyectos](https://img.shields.io/badge/Proyectos-7552A0?style=for-the-badge)](#proyectos-destacados)
 
 </div>
 
@@ -13,47 +13,55 @@
 
 ## Sobre mí
 
-Soy **Analista Programador y Diseñadora Gráfica**, titulada en Duoc UC, con un diplomado en Aplicaciones de Diseño y Desarrollo Web (190 horas).
+Soy **Analista Programador titulada en Duoc UC y Diseñadora Gráfica**, con un diplomado en Aplicaciones de Diseño y Desarrollo Web (190 horas).
 
-He participado en proyectos de desarrollo de software Full Stack con **React, Next.js, TypeScript, JavaScript, Java, Spring Boot, APIs REST, PostgreSQL, Prisma y Docker**, aplicando pruebas de software, Git/GitHub y Scrum.
+He desarrollado proyectos web y Full Stack con **React, Next.js, TypeScript, JavaScript, Java, Spring Boot, APIs REST, PostgreSQL, Prisma y Docker**, aplicando pruebas de software, Git y metodologías ágiles.
 
-Cuento con **8 años de trayectoria laboral en diseño gráfico**, dedicados al diseño, la gestión de proyectos gráficos y la atención de requerimientos de clientes. Mi experiencia en desarrollo de software se ha construido a través de proyectos web y trabajo colaborativo Full Stack. Esta doble formación me permite abordar soluciones digitales desde la implementación técnica hasta la experiencia de usuario.
+Tengo **8 años de experiencia laboral en diseño gráfico**, gestión de proyectos gráficos y atención de requerimientos de clientes. Mi trayectoria en desarrollo de software se ha construido a través de proyectos académicos, colaborativos y web corporativa. Combino ambas áreas para crear soluciones funcionales, visualmente coherentes y centradas en las personas.
 
 ## Proyectos destacados
 
 ### WALO — Plataforma de comercio electrónico para microemprendedores
 
-Proyecto de título Duoc UC · Desarrollo Full Stack en equipo.
+**Proyecto de título Duoc UC · Desarrollo Full Stack en equipo**
 
-Plataforma de comercio electrónico para microemprendedores que integra tiendas independientes, autenticación, catálogos optimizados para SEO, pedidos por WhatsApp, pagos Khipu, suscripciones y analítica.
+<p align="center"><a href="proyectos/walo.md"><img src="assets/projects/walo/portada.jpg" width="680" alt="WALO: página de presentación de la plataforma para microemprendedores"></a></p>
 
-**Mis aportes:** gestión de productos, categorías e imágenes; planes y límites de suscripción; moderación administrativa; aceptación de términos durante el onboarding; mejoras de interfaz y recorridos guiados (Driver.js); modelado de datos y pruebas con Vitest.
+Plataforma que integra tiendas independientes, autenticación, catálogos públicos, pedidos por WhatsApp, pagos Khipu, suscripciones y analítica.
 
-**13 pull requests integrados** desde mi cuenta en el repositorio colaborativo, con evidencias enlazadas en el caso de estudio. Trabajo en equipo mediante Scrum, GitHub Flow y CI/CD.
+**Mis aportes:** gestión de productos, categorías e imágenes; planes y límites de suscripción; moderación administrativa; aceptación de términos durante el onboarding; mejoras del dashboard y recorridos guiados; modelado de datos y pruebas. **13 pull requests integrados** desde mi cuenta, con evidencia enlazada en el caso de estudio.
 
-**Stack del proyecto:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Auth.js · Docker · DigitalOcean · Cloudflare R2.
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Auth.js · Docker · DigitalOcean · Cloudflare R2 · Vitest.
 
-**[Ver mi caso de estudio →](proyectos/walo.md)** · [Repositorio original del equipo](https://github.com/cocontador/walo-saas)
+**[Caso de estudio, capturas y video →](proyectos/walo.md)** · [Repositorio original del equipo](https://github.com/cocontador/walo-saas)
+
+---
 
 ### Vivero Bosque Antiguo — E-commerce
 
-Proyecto Full Stack con interfaz responsive y arquitectura de microservicios para productos, usuarios y ventas. Participé en el desarrollo del microservicio de productos.
+**Proyecto académico colaborativo · Java / Spring Boot y React**
 
-**Tecnologías:** React · JavaScript · Bootstrap · Java 17 · Spring Boot · Oracle · Maven · APIs REST.
+<p align="center"><a href="proyectos/bosque-antiguo.md"><img src="assets/projects/bosque-antiguo/catalogo.jpg" width="680" alt="Bosque Antiguo: catálogo de productos del vivero"></a></p>
 
-**[Ver caso de estudio, capturas y video →](proyectos/bosque-antiguo.md)** · [Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Versión inicial HTML/CSS/JS](https://github.com/pauzunigaa/bosque-antiguo)
+Tienda web con interfaz responsive y arquitectura de microservicios para productos, usuarios y ventas. Participé en el microservicio de productos; la demostración muestra el trabajo del equipo.
 
-[![Captura real del catálogo de Bosque Antiguo](assets/projects/bosque-antiguo/catalogo.jpg)](proyectos/bosque-antiguo.md)
+**Stack:** React · JavaScript · Bootstrap · Java 17 · Spring Boot · Oracle · Maven · APIs REST.
+
+**[Caso de estudio, capturas y video →](proyectos/bosque-antiguo.md)** · [Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Prototipo inicial](https://github.com/pauzunigaa/bosque-antiguo)
+
+---
 
 ### Ingelinf — Web corporativa
 
-Landing page responsive orientada a la presentación de servicios, optimización SEO y generación de contactos mediante formularios y WhatsApp.
+**Proyecto para cliente · Diseño y desarrollo web**
 
-**Tecnologías:** Next.js · JavaScript · Bootstrap.
+<p align="center"><a href="proyectos/ingelinf.md"><img src="assets/projects/ingelinf/portada.jpg" width="680" alt="Ingelinf: portada y formulario de cotización de la web corporativa"></a></p>
 
-[**Ver caso de estudio y capturas reales →**](proyectos/ingelinf.md) · [Demo publicada](https://ingelinf.vercel.app/)
+Landing page responsive orientada a la presentación de servicios, SEO técnico y generación de contactos mediante formularios de interfaz y WhatsApp.
 
-[![Captura real de la página pública de Ingelinf](assets/projects/ingelinf/portada.jpg)](proyectos/ingelinf.md)
+**Stack:** Next.js · React · JavaScript · Bootstrap · Vercel.
+
+**[Caso de estudio y capturas →](proyectos/ingelinf.md)** · [Demo publicada](https://ingelinf.vercel.app/)
 
 ## Stack tecnológico
 

@@ -1,4 +1,4 @@
-# WALO | Plataforma SaaS multitenant
+# WALO | Plataforma de comercio electrónico para microemprendedores
 
 > Proyecto de título — Analista Programador, Duoc UC. Desarrollo Full Stack en equipo.
 
@@ -41,7 +41,35 @@ Mis principales aportes:
 - Mejoras del dashboard y recorridos guiados con Driver.js para facilitar el uso del sistema.
 - Trabajo en equipo mediante historias de usuario, Scrum, ramas Git y pull requests.
 
-### Arquitectura general del equipo
+## Demostración y capturas reales
+
+La grabación corresponde a la ejecución local del proyecto. Se seleccionaron únicamente pantallas de demostración y se recortaron o cubrieron los identificadores de cuenta y tienda. El archivo de video no contiene audio ni pantallas de configuración de pagos.
+
+### Presentación de WALO
+
+![Página inicial de WALO](../assets/projects/walo/portada.jpg)
+
+### Mis aportes en la interfaz
+
+| Gestión de productos | Gestión de categorías |
+| --- | --- |
+| [![Listado de productos y acciones de gestión](../assets/projects/walo/productos.jpg)](../assets/projects/walo/productos.jpg) | [![Administración y creación de categorías](../assets/projects/walo/categorias.jpg)](../assets/projects/walo/categorias.jpg) |
+
+**Creación de un producto:** el fragmento muestra el formulario, el guardado y la aparición del nuevo producto en el listado.
+
+**[Ver o descargar la demostración en video (MP4 · 16 segundos)](../assets/projects/walo/demo-productos.mp4)**
+
+| Planes y suscripciones | Recorrido guiado con Driver.js |
+| --- | --- |
+| [![Detalle del plan y límites de uso](../assets/projects/walo/planes.jpg)](../assets/projects/walo/planes.jpg) | [![Ayuda contextual del recorrido guiado](../assets/projects/walo/recorrido.jpg)](../assets/projects/walo/recorrido.jpg) |
+
+### Experiencia de compra — alcance del equipo
+
+![Vitrina de productos y carrito, con la identificación de la tienda cubierta](../assets/projects/walo/carrito.jpg)
+
+El carrito muestra productos, cantidades, opciones de entrega y acceso a las alternativas de pedido mediante Khipu y WhatsApp. No se muestra una transacción de pago completada.
+
+## Arquitectura general del equipo
 
 ```mermaid
 flowchart TD
@@ -89,7 +117,6 @@ Se localizaron **13 pull requests de mi cuenta `pauzunigaa` integrados en el rep
 Los enlaces identifican los pull requests abiertos desde mi cuenta e integrados por el equipo; no atribuyen la totalidad del código del proyecto a una sola persona.
 
 ## Repositorio y documentación
-
 
 - [Repositorio original y documentación técnica](https://github.com/cocontador/walo-saas)
 - [Guía de testing del proyecto](https://github.com/cocontador/walo-saas/blob/main/TESTING_GUIDE.md)
