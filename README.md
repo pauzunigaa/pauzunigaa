@@ -1,15 +1,11 @@
 <div align="center">
 
-# Hola, soy Paulina Zúñiga 👋
+![Paulina Zúñiga — Analista Programador y Diseñadora Gráfica](assets/profile-banner.svg)
 
-**Analista Programador · Diseñadora Gráfica**
-
-Full Stack Development · UX/UI · Diseño digital
+**Desarrollo de software · UX/UI · Diseño digital**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3867A3?style=for-the-badge)](https://www.linkedin.com/in/paulina-zuniga/)
 [![GitHub](https://img.shields.io/badge/GitHub-7552A0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pauzunigaa)
-
-Viña del Mar, Chile
 
 </div>
 
@@ -17,11 +13,11 @@ Viña del Mar, Chile
 
 ## Sobre mí
 
-Soy **Analista Programador y Diseñadora Gráfica, titulada en Duoc UC**, con un diplomado en Aplicaciones de Diseño y Desarrollo Web (190 horas).
+Soy **Analista Programador y Diseñadora Gráfica**, titulada en Duoc UC, con un diplomado en Aplicaciones de Diseño y Desarrollo Web (190 horas).
 
 He participado en proyectos de desarrollo de software Full Stack con **React, Next.js, TypeScript, JavaScript, Java, Spring Boot, APIs REST, PostgreSQL, Prisma y Docker**, aplicando pruebas de software, Git/GitHub y Scrum.
 
-Cuento además con **8 años de trayectoria laboral en diseño gráfico**, gestión de proyectos y atención de requerimientos de clientes. Mi doble formación me permite combinar desarrollo de software, diseño UX/UI y una visión orientada a las personas y al negocio.
+Cuento con **8 años de trayectoria laboral en diseño gráfico**, dedicados al diseño, la gestión de proyectos gráficos y la atención de requerimientos de clientes. Mi experiencia en desarrollo de software se ha construido a través de proyectos web y trabajo colaborativo Full Stack. Esta doble formación me permite abordar soluciones digitales desde la implementación técnica hasta la experiencia de usuario.
 
 ## Stack tecnológico
 
@@ -31,7 +27,7 @@ Cuento además con **8 años de trayectoria laboral en diseño gráfico**, gesti
 
 ### Backend y bases de datos
 
-![Java](https://img.shields.io/badge/Java-336B60?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-336B60?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-336B60?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-336B60?style=flat-square&logo=python&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs%20REST-336B60?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336B60?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-336B60?style=flat-square&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-336B60?style=flat-square&logo=prisma&logoColor=white)
+![Java](https://img.shields.io/badge/Java-336B60?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-336B60?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-336B60?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-336B60?style=flat-square&logo=python&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs%20REST-336B60?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336B60?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-336B60?style=flat-square&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-336B60?style=flat-square&logo=prisma&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-336B60?style=flat-square)
 
 ### Cloud, testing y herramientas
 
@@ -44,7 +40,7 @@ Cuento además con **8 años de trayectoria laboral en diseño gráfico**, gesti
 
 ## Proyectos destacados
 
-### WALO — Plataforma SaaS multitenant
+### WALO — Plataforma de comercio electrónico para microemprendedores
 
 Proyecto de título Duoc UC · Desarrollo Full Stack en equipo.
 
@@ -54,15 +50,15 @@ Plataforma de comercio electrónico para microemprendedores que integra tiendas 
 
 **Stack del proyecto:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Auth.js · Docker · DigitalOcean · Cloudflare R2.
 
-[Ver repositorio del equipo](https://github.com/cocontador/walo-saas)
+**[Ver mi caso de estudio →](proyectos/walo.md)** · [Repositorio original del equipo](https://github.com/cocontador/walo-saas)
 
 ### Vivero Bosque Antiguo — E-commerce
 
 Proyecto Full Stack con interfaz responsive y arquitectura de microservicios para productos, usuarios y ventas. Participé en el desarrollo del microservicio de productos.
 
-**Tecnologías:** React · JavaScript · Bootstrap · Java · Spring Boot · Maven · APIs REST.
+**Tecnologías:** React · JavaScript · Bootstrap · Java 17 · Spring Boot · Oracle · Maven · APIs REST.
 
-[Frontend](https://github.com/pauzunigaa/bosque-antiguo-react) · [Microservicio de productos](https://github.com/pauzunigaa/bosque-antiguo-producto)
+[Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Versión inicial HTML/CSS/JS](https://github.com/pauzunigaa/bosque-antiguo)
 
 ### Ingelinf — Web corporativa
 
