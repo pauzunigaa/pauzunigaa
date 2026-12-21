@@ -41,7 +41,9 @@ Proyecto Full Stack con interfaz responsive y arquitectura de microservicios par
 
 **Tecnologías:** React · JavaScript · Bootstrap · Java 17 · Spring Boot · Oracle · Maven · APIs REST.
 
-[Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Versión inicial HTML/CSS/JS](https://github.com/pauzunigaa/bosque-antiguo)
+**[Ver caso de estudio, capturas y video →](proyectos/bosque-antiguo.md)** · [Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Versión inicial HTML/CSS/JS](https://github.com/pauzunigaa/bosque-antiguo)
+
+[![Captura real del catálogo de Bosque Antiguo](assets/projects/bosque-antiguo/catalogo.jpg)](proyectos/bosque-antiguo.md)
 
 ### Ingelinf — Web corporativa
 
