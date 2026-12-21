@@ -1,16 +1,86 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pauzunigaa/pauzunigaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Paulina Zúñiga 👋
 
-Here are some ideas to get you started:
+**Analista Programador · Diseñadora Gráfica**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full Stack Development · UX/UI · Diseño digital
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3867A3?style=for-the-badge)](https://www.linkedin.com/in/paulina-zuniga/)
+[![GitHub](https://img.shields.io/badge/GitHub-7552A0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pauzunigaa)
+
+Viña del Mar, Chile
+
+</div>
+
+---
+
+## Sobre mí
+
+Soy **Analista Programador y Diseñadora Gráfica, titulada en Duoc UC**, con un diplomado en Aplicaciones de Diseño y Desarrollo Web (190 horas).
+
+He participado en proyectos de desarrollo de software Full Stack con **React, Next.js, TypeScript, JavaScript, Java, Spring Boot, APIs REST, PostgreSQL, Prisma y Docker**, aplicando pruebas de software, Git/GitHub y Scrum.
+
+Cuento además con **8 años de trayectoria laboral en diseño gráfico**, gestión de proyectos y atención de requerimientos de clientes. Mi doble formación me permite combinar desarrollo de software, diseño UX/UI y una visión orientada a las personas y al negocio.
+
+## Stack tecnológico
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-3867A3?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-3867A3?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3867A3?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-3867A3?style=flat-square&logo=javascript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3867A3?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-3867A3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-3867A3?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-3867A3?style=flat-square&logo=css&logoColor=white)
+
+### Backend y bases de datos
+
+![Java](https://img.shields.io/badge/Java-336B60?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-336B60?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-336B60?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-336B60?style=flat-square&logo=python&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs%20REST-336B60?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336B60?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-336B60?style=flat-square&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-336B60?style=flat-square&logo=prisma&logoColor=white)
+
+### Cloud, testing y herramientas
+
+![Docker](https://img.shields.io/badge/Docker-475D87?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-475D87?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-475D87?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-475D87?style=flat-square&logo=githubactions&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-475D87?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-475D87?style=flat-square&logo=vitest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-475D87?style=flat-square&logo=postman&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-475D87?style=flat-square&logo=apachemaven&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-475D87?style=flat-square&logo=jira&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-475D87?style=flat-square&logo=linux&logoColor=white)
+
+### Diseño y UX/UI
+
+![Figma](https://img.shields.io/badge/Figma-7552A0?style=flat-square&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-7552A0?style=flat-square) ![Illustrator](https://img.shields.io/badge/Illustrator-7552A0?style=flat-square) ![InDesign](https://img.shields.io/badge/InDesign-7552A0?style=flat-square) ![UX/UI](https://img.shields.io/badge/UX%2FUI-7552A0?style=flat-square) ![Design Thinking](https://img.shields.io/badge/Design%20Thinking-7552A0?style=flat-square)
+
+
+## Proyectos destacados
+
+### WALO — Plataforma SaaS multitenant
+
+Proyecto de título Duoc UC · Desarrollo Full Stack en equipo.
+
+Plataforma de comercio electrónico para microemprendedores que integra tiendas independientes, autenticación, catálogos optimizados para SEO, pedidos por WhatsApp, pagos Khipu, suscripciones y analítica.
+
+**Mis aportes:** gestión de productos e imágenes, límites de planes, modelado de datos multitenant y pruebas con Vitest. Trabajo colaborativo con Scrum, pull requests y GitHub Actions.
+
+**Stack del proyecto:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Auth.js · Docker · DigitalOcean · Cloudflare R2.
+
+[Ver repositorio del equipo](https://github.com/cocontador/walo-saas)
+
+### Vivero Bosque Antiguo — E-commerce
+
+Proyecto Full Stack con interfaz responsive y arquitectura de microservicios para productos, usuarios y ventas. Participé en el desarrollo del microservicio de productos.
+
+**Tecnologías:** React · JavaScript · Bootstrap · Java · Spring Boot · Maven · APIs REST.
+
+[Frontend](https://github.com/pauzunigaa/bosque-antiguo-react) · [Microservicio de productos](https://github.com/pauzunigaa/bosque-antiguo-producto)
+
+### Ingelinf — Web corporativa
+
+Landing page responsive orientada a la presentación de servicios, optimización SEO y generación de contactos mediante formularios y WhatsApp.
+
+**Tecnologías:** Next.js · JavaScript · Bootstrap.
+
+[Repositorio](https://github.com/pauzunigaa/ingelinf)
+
+## Formación complementaria
+
+- Diplomado en Aplicaciones de Diseño y Desarrollo Web — Duoc UC (190 horas).
+- IA Aplicada a la Gestión Logística — Duoc UC (18 horas).
+- Gestión de Proyectos Ágiles y Lean · Design Thinking — UPLA.
+- Introducción a UX/UI — AIEP.
+- HTML5 + CSS — SENCE.
+- Python Essentials — Cisco.
+
+## Contacto
+
+[Conectemos en LinkedIn](https://www.linkedin.com/in/paulina-zuniga/) · [Explora mis repositorios](https://github.com/pauzunigaa?tab=repositories)
