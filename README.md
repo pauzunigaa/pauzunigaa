@@ -4,6 +4,7 @@
 
 **Desarrollo de software · UX/UI · Diseño digital**
 
+[![Portafolio](https://img.shields.io/badge/Portafolio-336B60?style=for-the-badge)](https://paulina-zuniga.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3867A3?style=for-the-badge)](https://www.linkedin.com/in/paulina-zuniga/)
 [![Proyectos](https://img.shields.io/badge/Proyectos-7552A0?style=for-the-badge)](#proyectos-destacados)
 
@@ -92,4 +93,4 @@ Landing page responsive orientada a la presentación de servicios, SEO técnico 
 
 ## Contacto
 
-[Conectemos en LinkedIn](https://www.linkedin.com/in/paulina-zuniga/) · [Explora mis repositorios](https://github.com/pauzunigaa?tab=repositories)
+[Visita mi portafolio profesional](https://paulina-zuniga.vercel.app/) · [Conectemos en LinkedIn](https://www.linkedin.com/in/paulina-zuniga/) · [Explora mis repositorios](https://github.com/pauzunigaa?tab=repositories)
