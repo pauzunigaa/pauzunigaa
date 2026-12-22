@@ -25,7 +25,7 @@ Tengo **8 años de experiencia laboral en diseño gráfico**, gestión de proyec
 
 ### Portafolio personal — Diseño & Desarrollo
 
-Web profesional que conecta mis dos áreas: desarrollo de software y diseño gráfico. Incluye casos de estudio, galerías y videos, descarga de CV, tema claro/oscuro y diseño responsive.
+Mi portafolio conecta mis dos áreas: desarrollo de software y diseño gráfico. Presento una selección de trabajos representativos de mi trayectoria, con casos de estudio, galerías y videos, además de mi CV.
 
 **Stack:** Next.js · React · TypeScript · CSS · Vercel.
 
@@ -39,7 +39,7 @@ Web profesional que conecta mis dos áreas: desarrollo de software y diseño gr�
 
 <p align="center"><a href="proyectos/walo.md"><img src="assets/projects/walo/portada.jpg" width="680" alt="WALO: página de presentación de la plataforma para microemprendedores"></a></p>
 
-Plataforma que integra tiendas independientes, autenticación, catálogos públicos, pedidos por WhatsApp, pagos Khipu, suscripciones y analítica.
+Durante mi proyecto de título participé en el desarrollo de WALO, una plataforma que integra tiendas independientes, autenticación, catálogos públicos, pedidos por WhatsApp, pagos Khipu, suscripciones y analítica.
 
 **Mis aportes:** gestión de productos, categorías e imágenes; planes y límites de suscripción; moderación administrativa; aceptación de términos durante el onboarding; mejoras del dashboard y recorridos guiados; modelado de datos y pruebas. **13 pull requests integrados** desde mi cuenta, con evidencia enlazada en el caso de estudio.
 
@@ -55,7 +55,7 @@ Plataforma que integra tiendas independientes, autenticación, catálogos públi
 
 <p align="center"><a href="proyectos/bosque-antiguo.md"><img src="assets/projects/bosque-antiguo/catalogo.jpg" width="680" alt="Bosque Antiguo: catálogo de productos del vivero"></a></p>
 
-Tienda web con interfaz responsive y arquitectura de microservicios para productos, usuarios y ventas. Participé en el microservicio de productos; la demostración muestra el trabajo del equipo.
+En este proyecto académico trabajé junto a mi equipo en una tienda web con interfaz responsive y arquitectura de microservicios para productos, usuarios y ventas. Mi aporte se centró en el microservicio de productos; la demostración muestra el trabajo conjunto.
 
 **Stack:** React · JavaScript · Bootstrap · Java 17 · Spring Boot · Oracle · Maven · APIs REST.
 
@@ -69,7 +69,7 @@ Tienda web con interfaz responsive y arquitectura de microservicios para product
 
 <p align="center"><a href="proyectos/ingelinf.md"><img src="assets/projects/ingelinf/portada.jpg" width="680" alt="Ingelinf: portada y formulario de cotización de la web corporativa"></a></p>
 
-Landing page responsive orientada a la presentación de servicios, SEO técnico y generación de contactos mediante formularios de interfaz y WhatsApp.
+Participé en el diseño y desarrollo frontend de una landing page responsive para presentar los servicios de Ingelinf, mejorar su presencia digital y facilitar el contacto mediante formularios que continúan la atención por WhatsApp.
 
 **Stack:** Next.js · React · JavaScript · Bootstrap · Vercel.
 
