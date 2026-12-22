@@ -5,6 +5,7 @@
 **Desarrollo de software · UX/UI · Diseño digital**
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-336B60?style=for-the-badge)](https://paulina-zuniga.vercel.app/)
+[![Código del portafolio](https://img.shields.io/badge/C%C3%B3digo%20del%20portafolio-243D33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pauzunigaa/portafolio-paulina)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3867A3?style=for-the-badge)](https://www.linkedin.com/in/paulina-zuniga/)
 [![Proyectos](https://img.shields.io/badge/Proyectos-7552A0?style=for-the-badge)](#proyectos-destacados)
 
@@ -21,6 +22,16 @@ He desarrollado proyectos web y Full Stack con **React, Next.js, TypeScript, Jav
 Tengo **8 años de experiencia laboral en diseño gráfico**, gestión de proyectos gráficos y atención de requerimientos de clientes. Mi trayectoria en desarrollo de software se ha construido a través de proyectos académicos, colaborativos y web corporativa. Combino ambas áreas para crear soluciones funcionales, visualmente coherentes y centradas en las personas.
 
 ## Proyectos destacados
+
+### Portafolio personal — Diseño & Desarrollo
+
+Web profesional que conecta mis dos áreas: desarrollo de software y diseño gráfico. Incluye casos de estudio, galerías y videos, descarga de CV, tema claro/oscuro y diseño responsive.
+
+**Stack:** Next.js · React · TypeScript · CSS · Vercel.
+
+**[Ver portafolio →](https://paulina-zuniga.vercel.app/)** · [Código fuente](https://github.com/pauzunigaa/portafolio-paulina)
+
+---
 
 ### WALO — Plataforma de comercio electrónico para microemprendedores
 
