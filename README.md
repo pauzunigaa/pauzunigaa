@@ -25,11 +25,11 @@ Tengo **8 años de experiencia laboral en diseño gráfico**, gestión de proyec
 
 ### Portafolio personal — Diseño & Desarrollo
 
-Mi portafolio conecta mis dos áreas: desarrollo de software y diseño gráfico. Presento una selección de trabajos representativos de mi trayectoria, con casos de estudio, galerías y videos, además de mi CV.
+Mi portafolio conecta mis dos áreas: desarrollo de software y diseño gráfico. Presento una selección de trabajos representativos de mi trayectoria, con casos de estudio, galerías, videos, diagramas técnicos y mi CV. El sitio está disponible en español e inglés.
 
 **Stack:** Next.js · React · TypeScript · CSS · Vercel.
 
-**[Ver portafolio →](https://paulina-zuniga.vercel.app/)** · [Código fuente](https://github.com/pauzunigaa/portafolio-paulina)
+**[Ver portafolio →](https://paulina-zuniga.vercel.app/)** · [English version](https://paulina-zuniga.vercel.app/en/) · [Código fuente](https://github.com/pauzunigaa/portafolio-paulina) · [Pruebas y compilación](https://github.com/pauzunigaa/portafolio-paulina/actions)
 
 ---
 
@@ -45,7 +45,7 @@ Durante mi proyecto de título participé en el desarrollo de WALO, una platafor
 
 **Stack:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Auth.js · Docker · DigitalOcean · Cloudflare R2 · Vitest.
 
-**[Caso de estudio, capturas y video →](proyectos/walo.md)** · [Repositorio original del equipo](https://github.com/cocontador/walo-saas)
+**[Caso de estudio, arquitectura y video →](https://paulina-zuniga.vercel.app/proyectos/walo/)** · [Evidencia de mis contribuciones](proyectos/walo.md) · [Repositorio original del equipo](https://github.com/cocontador/walo-saas)
 
 ---
 
@@ -59,7 +59,7 @@ En este proyecto académico trabajé junto a mi equipo en una tienda web con int
 
 **Stack:** React · JavaScript · Bootstrap · Java 17 · Spring Boot · Oracle · Maven · APIs REST.
 
-**[Caso de estudio, capturas y video →](proyectos/bosque-antiguo.md)** · [Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Prototipo inicial](https://github.com/pauzunigaa/bosque-antiguo)
+**[Caso de estudio, arquitectura y video →](https://paulina-zuniga.vercel.app/proyectos/bosque-antiguo/)** · [Documentación del proyecto](proyectos/bosque-antiguo.md) · [Frontend en React](https://github.com/pauzunigaa/bosque-antiguo-react) · [Backend en Java](https://github.com/pauzunigaa/bosque-antiguo-producto) · [Prototipo inicial](https://github.com/pauzunigaa/bosque-antiguo)
 
 ---
 
@@ -73,7 +73,7 @@ Participé en el diseño y desarrollo frontend de una landing page responsive pa
 
 **Stack:** Next.js · React · JavaScript · Bootstrap · Vercel.
 
-**[Caso de estudio y capturas →](proyectos/ingelinf.md)** · [Demo publicada](https://ingelinf.vercel.app/)
+**[Caso de estudio y capturas →](https://paulina-zuniga.vercel.app/proyectos/ingelinf/)** · [Documentación del proyecto](proyectos/ingelinf.md) · [Demo publicada](https://ingelinf.vercel.app/)
 
 ## Stack tecnológico
 
